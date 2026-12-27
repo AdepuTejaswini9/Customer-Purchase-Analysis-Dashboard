@@ -51,7 +51,8 @@ This project analyzes customer purchasing behavior using Microsoft Excel. The da
 
 ## Dashboard Preview
 
-(Add dashboard screenshot here)
+<img width="871" height="681" alt="dashboard_preview" src="https://github.com/user-attachments/assets/ad1fcb87-d37e-4120-afcc-19095ed5af6d" />
+
 
 ---
 
